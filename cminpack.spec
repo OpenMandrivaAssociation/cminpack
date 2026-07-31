@@ -5,7 +5,7 @@
 %bcond_with tests
 
 Name:		cminpack
-Version:	1.3.11
+Version:	1.3.14
 Release:	1
 Summary:	Solver for nonlinear equations and nonlinear least squares problems
 License:	Minpack
