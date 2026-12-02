@@ -10,7 +10,7 @@ Release:	1
 Summary:	Solver for nonlinear equations and nonlinear least squares problems
 License:	Minpack
 Group:		System/Libraries
-URL:		https://devernay.free.fr/hacks/cminpack
+URL:		https://devernay.github.io/cminpack/
 Source0:	https://github.com/devernay/cminpack/archive/v%{version}/%{name}-%{version}.tar.gz
 
 BuildSystem:	cmake
